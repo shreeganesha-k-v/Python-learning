@@ -30,6 +30,27 @@ print(my_str[::-1]) # dlrow olleH , reverse
 print('Hello' in my_str)  # True
 print('hi' in my_str)    # False
 
+uppercase_my_str = my_str.upper() # HELLO WORLD
+lowercase_my_str = my_str.lower() # hello world
+
+str = "  aa  "
+stripped = str.strip() # aa
+
+replaced_my_str = my_str.replace('Hello', 'Hi')
+split_words = my_str.split() # ["Hello", "World"]
+
+my_list = ['hello', 'world']
+joined_my_str = ' '.join(my_list) # hello world
+
+starts_with_hello = my_str.startswith('Hello') #True
+ends_with_world = my_str.endswith('world') # True
+
+world_index = my_str.find('world') # Returns the index of the first occurrence of substring, or -1 if it doesn't find one.
+o_count = my_str.count('o')
+
+my_str = 'hello world'
+title_case_my_str = my_str.title() #Returns a new string with the first letter of each word capitalized.
+
 msg = "It's a sunny day"
 quote = 'She said, "Hello World!"'
 #Escape characters
